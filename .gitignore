@@ -46,3 +46,5 @@ app.*.map.json
 
 # Local visual-verification render harness (not part of the test suite)
 test/_visual/
+config.bat
+node_modules
